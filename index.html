@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OmniConvert - Free & Fast File Converter</title>
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <header>
+        <div class="logo">OmniConvert</div>
+        <nav>
+            <a href="/">Home</a>
+            <a href="https://github.com" target="_blank">About</a>
+            <a href="https://github.com" target="_blank">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Convert Your Files Instantly</h1>
+        <p>Convert documents, images, audio, and video files securely for free.</p>
+    </div>
+
+    <div class="upload-card">
+        <div class="drop-zone">
+            <h2>📂 Drag & Drop Files</h2>
+            <p>or</p>
+            <input type="file" id="fileInput">
+        </div>
+
+        <div class="formats">
+            <div>
+                <label>From</label>
+                <select id="fromFormat" readonly>
+                    <option value="">Choose file...</option>
+                </select>
+            </div>
+            <div>
+                <label>To</label>
+                <select id="toFormat">
+                    <option value="">Select target...</option>
+                </select>
+            </div>
+        </div>
+
+        <button id="convertBtn" disabled>
+            Convert File
+        </button>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
